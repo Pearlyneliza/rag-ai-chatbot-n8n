@@ -1,0 +1,22 @@
+## 🔑 Environment Setup
+
+To run this project, you will need the following API keys:
+
+- OpenAI API Key  
+- Pinecone API Key  
+
+### Pinecone Setup
+1. Create an account at Pinecone  
+2. Create a new index:
+   - Dimension: 1536  
+   - Metric: cosine  
+3. Note your:
+   - API Key  
+   - Environment / Region  
+   - Index Name  
+
+### OpenAI Setup
+1. Generate an API key from OpenAI  
+2. Use the same embedding model configured in the workflow  
+
+⚠️ Do not share your API keys publicly.
